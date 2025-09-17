@@ -1,0 +1,293 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: grey;  
+    color: darkslategray;
+    text-align: center; }
+
+
+header, h1 , h2 , h3 {
+    color: rgb(81, 81, 128);
+    margin-top: 20px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin: 10px 20px;
+}
+img {
+    display: block;
+    margin: 10px auto;
+    border-radius: 10px; 
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+}
+
+a {
+    text-decoration: none;
+    color: rgb(50, 50, 209);
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+a:hover {
+    color: rgb(228, 76, 76);
+}
+
+
+.social-icons img {
+    width: 60px;
+    height: 60px;
+    margin: 10px;
+    transition: transform 0.2s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.1);
+}
+
+
+.product-box {
+    background: white;
+    border: 1px solid white;
+    padding: 15px;
+    margin: 20px auto;
+    width: 60%;
+    border-radius: 8px;
+}
+
+
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, lightgray, whitesmoke);  
+    color: darkslategray;
+    text-align: center;
+}
+
+/* Headings */
+header, h1, h2, h3 {
+    color: darkslateblue;
+    margin-top: 20px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* Paragraphs */
+p {
+    font-size: 17px;
+    line-height: 1.7;
+    margin: 15px 25px;
+    color: black;
+}
+
+/* Images */
+img {
+    display: block;
+    margin: 15px auto;
+    border-radius: 12px; 
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15); 
+    transition: transform 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: mediumblue;
+    font-weight: bold;
+    margin: 0 12px;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: crimson;
+}
+
+/* Social Icons */
+.social-icons img {
+    width: 55px;
+    height: 55px;
+    margin: 10px;
+    border-radius: 50%;
+    background: white;
+    padding: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.social-icons img:hover {
+    transform: scale(1.15);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Product Box */
+.product-box {
+    background: white;
+    border: 1px solid lightgray;
+    padding: 20px;
+    margin: 25px auto;
+    width: 65%;
+    border-radius: 12px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+form {
+    background: white;
+    padding: 25px;
+    margin: 30px auto;
+    width: 50%;
+    border-radius: 12px;
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+    text-align: left;
+}
+
+
+form label {
+    display: inline-block;
+    width: 100px;
+    font-weight: bold;
+    color: darkslateblue;
+    margin-bottom: 8px;
+}
+
+
+form input[type="text"] {
+    width: 70%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+form input[type="text"]:focus {
+    border: 1px solid mediumblue;
+    box-shadow: 0 0 8px rgba(0, 0, 255, 0.2);
+    outline: none;
+}
+
+
+form input[type="submit"] {
+    background: mediumblue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+form input[type="submit"]:hover {
+    background: crimson;
+}
+
+
+.error {
+    color: crimson;
+    font-size: 14px;
+    margin-left: 105px; 
+    display: block;
+    margin-bottom: 10px;
+}
+
+.chatbot-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 320px;
+  height: 400px;
+  background: #fff;
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  z-index: 1000;
+}
+
+
+.chatbot-header {
+  background: darkslateblue;
+  color: white;
+  padding: 12px;
+  font-weight: bold;
+  text-align: center;
+}
+
+
+.chatbot-messages {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+  background: #f9f9f9;
+  font-size: 14px;
+}
+
+
+.user-message {
+  background: #007bff;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 12px;
+  margin: 5px 0;
+  text-align: right;
+  max-width: 80%;
+  margin-left: auto;
+}
+
+
+.bot-message {
+  background: #e5e5e5;
+  color: black;
+  padding: 8px 12px;
+  border-radius: 12px;
+  margin: 5px 0;
+  text-align: left;
+  max-width: 80%;
+  margin-right: auto;
+}
+
+
+.chatbot-input-area {
+  display: flex;
+  border-top: 1px solid #ccc;
+}
+
+.chatbot-input-area input {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  font-size: 14px;
+  outline: none;
+}
+
+.chatbot-input-area button {
+  border: none;
+  background: darkslateblue;
+  color: white;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.chatbot-input-area button:hover {
+  background: crimson;
+}
